@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Checker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Weather Checker</h1>
+
+    <label for="city">City</label>
+    <select id="city">
+      <option value="9.08,7.40">Abuja</option>
+      <option value="6.52,3.38">Lagos</option>
+      <option value="12.00,8.59">Kano</option>
+    </select>
+    <button id="save-city" type="button">Save city</button>
+
+    <p id="message" class="message"></p>
+    <button id="retry" type="button" hidden>Retry</button>
+
+    <div class="card">
+      <p>Temperature: <span id="temp"></span> °C</p>
+      <p>Wind: <span id="wind"></span> km/h</p>
+      <p>Updated: <span id="time"></span></p>
+    </div>
+
+    <h2>Saved cities</h2>
+    <ul id="saved-list"></ul>
+  </main>
+</body>
+</html>
